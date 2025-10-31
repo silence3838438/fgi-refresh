@@ -158,7 +158,7 @@ fgi-refresh-plugin/
 替换为: 你的 GitHub 用户名
 
 查找: xxxxx
-替换为: 你的 QQ/QQ群号
+替换为: 你的 QQ 号
 ```
 
 需要修改的文件：
@@ -183,7 +183,7 @@ fgi-refresh-plugin/
 
 - [ ] 制作演示视频（推荐）
 - [ ] 创建 GitHub 仓库
-- [ ] 建立用户支持渠道（QQ群/微信群）
+- [ ] 建立用户支持渠道（QQ/微信群）
 - [ ] 编写更多示例
 
 ---
@@ -285,7 +285,7 @@ const { customRefreshRef, isRefreshing } = useRefresh(async () => {
 
 - 📧 邮箱: 951123604@qq.com
 - 🐙 GitHub: github.com/silence3838438/fgi-refresh
-- 💬 QQ群: 951123604
+- 💬 QQ: 951123604
 
 ### 反馈渠道
 

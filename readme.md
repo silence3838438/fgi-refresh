@@ -499,7 +499,7 @@ Copyright (c) 2024 MichaelNengQiang
 
 - 📧 邮箱: 951123604@qq.com
 - 🐙 GitHub: [@silence3838438](https://github.com/silence3838438)
-- 💬 QQ群: 951123604
+- 💬 QQ: 951123604
 
 ---
 
