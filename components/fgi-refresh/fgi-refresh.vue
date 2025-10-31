@@ -18,7 +18,7 @@
 import { ref, watch, computed } from 'vue'
 
 // 默认 Logo（Base64 编码，确保跨平台兼容）
-const defaultLogo = '/static/logo.png' // 这里应该是完整的 Base64
+const defaultLogo = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAADW0lEQVR4nO2dS2sUQRSFv0RQEQRXCM...' // 这里应该是完整的 Base64
 
 // Props
 const props = defineProps({
